@@ -60,8 +60,8 @@ Clone this template repository as a sibling folder to reactor-uc:
 
 ```shell
 cd ..
-git clone --depth=1 --branch reactor-uc https://github.com/lf-lang/lf-patmos-template.git lf-patmos-template
-cd lf-patmos-template
+git clone --depth=1 https://github.com/lf-lang/ulf-patmos-template.git ulf-patmos-template
+cd ulf-patmos-template
 ```
 
 ## 5. Build
